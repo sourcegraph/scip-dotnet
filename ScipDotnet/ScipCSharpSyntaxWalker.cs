@@ -22,10 +22,19 @@ public class ScipCSharpSyntaxWalker : CSharpSyntaxWalker
     {
         if (!node.IsVar)
         {
-            _scipDocumentIndexer.VisitOccurrence(_semanticModel.GetSymbolInfo(node).Symbol, node.GetLocation(), false);
+            _scipDocumentIndexer.VisitOccurrence(Referenced(node), node.GetLocation(), false);
         }
 
         base.VisitIdentifierName(node);
+    }
+
+    // The symbol a name binds to or, where binding picks none and names exactly one candidate, that candidate:
+    // a method group converted to `System.Delegate` (`app.MapGet("/items", GetItems)`) has no symbol, and its
+    // method as the only candidate (CandidateReason.OverloadResolutionFailure), although the code compiles.
+    private ISymbol? Referenced(SimpleNameSyntax node)
+    {
+        var info = _semanticModel.GetSymbolInfo(node);
+        return info.Symbol ?? (info.CandidateSymbols.Length == 1 ? info.CandidateSymbols[0] : null);
     }
 
     public override void VisitClassDeclaration(ClassDeclarationSyntax node)
