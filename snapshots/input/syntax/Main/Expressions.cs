@@ -337,4 +337,18 @@ public class Expressions
         var a = s is int.MaxValue;
         var d = s is nameof(a);
     }
+
+    void MethodGroupAsDelegate()
+    {
+        TakeDelegate(MethodGroupTarget);
+    }
+
+    void TakeDelegate(Delegate handler)
+    {
+    }
+
+    int MethodGroupTarget(int page)
+    {
+        return page;
+    }
 }
