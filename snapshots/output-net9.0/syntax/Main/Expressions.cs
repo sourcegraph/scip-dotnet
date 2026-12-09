@@ -840,4 +840,32 @@
 //                ^ reference local 78
 //                            ^ reference local 81
       }
+
+      void MethodGroupAsDelegate()
+//         ^^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . Main/Expressions#MethodGroupAsDelegate().
+//                               documentation ```cs\nprivate void Expressions.MethodGroupAsDelegate()\n```
+      {
+          TakeDelegate(MethodGroupTarget);
+//        ^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Expressions#TakeDelegate().
+//                     ^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Expressions#MethodGroupTarget().
+      }
+
+      void TakeDelegate(Delegate handler)
+//         ^^^^^^^^^^^^ definition scip-dotnet nuget . . Main/Expressions#TakeDelegate().
+//                      documentation ```cs\nprivate void Expressions.TakeDelegate(Delegate handler)\n```
+//                      ^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/Delegate#
+//                               ^^^^^^^ definition scip-dotnet nuget . . Main/Expressions#TakeDelegate().(handler)
+//                                       documentation ```cs\nDelegate handler\n```
+      {
+      }
+
+      int MethodGroupTarget(int page)
+//        ^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . Main/Expressions#MethodGroupTarget().
+//                          documentation ```cs\nprivate int Expressions.MethodGroupTarget(int page)\n```
+//                              ^^^^ definition scip-dotnet nuget . . Main/Expressions#MethodGroupTarget().(page)
+//                                   documentation ```cs\nint page\n```
+      {
+          return page;
+//               ^^^^ reference scip-dotnet nuget . . Main/Expressions#MethodGroupTarget().(page)
+      }
   }
