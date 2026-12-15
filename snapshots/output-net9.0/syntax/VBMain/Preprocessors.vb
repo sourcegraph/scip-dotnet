@@ -1,17 +1,17 @@
   Imports System.Diagnostics.CodeAnalysis
 '         ^^^^^^ reference scip-dotnet nuget . . System/
-'                ^^^^^^^^^^^ reference scip-dotnet nuget . . Diagnostics/
-'                            ^^^^^^^^^^^^ reference scip-dotnet nuget . . CodeAnalysis/
+'                ^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/
+'                            ^^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/CodeAnalysis/
 
   Namespace VBMain
-'           ^^^^^^ reference scip-dotnet nuget . . VBMain/
+'           ^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/
       <SuppressMessage("ReSharper", "all")>
-'      ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 CodeAnalysis/SuppressMessageAttribute#`.ctor`().
+'      ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/Diagnostics/CodeAnalysis/SuppressMessageAttribute#`.ctor`().
       Public Class Preprocessors
-'                  ^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Preprocessors#
+'                  ^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Preprocessors#
 '                                documentation ```vb\nClass Preprocessors\n```
           Private Function OperatingSystem() As String
-'                          ^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Preprocessors#OperatingSystem().
+'                          ^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Preprocessors#OperatingSystem().
 '                                          documentation ```vb\nPrivate Function Preprocessors.OperatingSystem() As String\n```
   #If WIN32 Then
               Dim Os As String = "Win32"

@@ -1,17 +1,17 @@
   Imports System.Diagnostics.CodeAnalysis
 '         ^^^^^^ reference scip-dotnet nuget . . System/
-'                ^^^^^^^^^^^ reference scip-dotnet nuget . . Diagnostics/
-'                            ^^^^^^^^^^^^ reference scip-dotnet nuget . . CodeAnalysis/
+'                ^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/
+'                            ^^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/CodeAnalysis/
 
   Namespace VBMain
-'           ^^^^^^ reference scip-dotnet nuget . . VBMain/
+'           ^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/
       <SuppressMessage("ReSharper", "all")>
-'      ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 10.0.0.0 CodeAnalysis/SuppressMessageAttribute#`.ctor`().
+'      ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 10.0.0.0 System/Diagnostics/CodeAnalysis/SuppressMessageAttribute#`.ctor`().
       Public Class Identifiers
-'                  ^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Identifiers#
+'                  ^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Identifiers#
 '                              documentation ```vb\nClass Identifiers\n```
           Private Sub SpecialNames()
-'                     ^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Identifiers#SpecialNames().
+'                     ^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Identifiers#SpecialNames().
 '                                  documentation ```vb\nPrivate Sub Identifiers.SpecialNames()\n```
               Dim [const] = 42
 '                 ^^^^^^^ definition local 0

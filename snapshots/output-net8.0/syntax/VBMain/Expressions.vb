@@ -1,18 +1,18 @@
   Imports System.Diagnostics.CodeAnalysis
 '         ^^^^^^ reference scip-dotnet nuget . . System/
-'                ^^^^^^^^^^^ reference scip-dotnet nuget . . Diagnostics/
-'                            ^^^^^^^^^^^^ reference scip-dotnet nuget . . CodeAnalysis/
+'                ^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/
+'                            ^^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/CodeAnalysis/
 
   Namespace VBMain
-'           ^^^^^^ reference scip-dotnet nuget . . VBMain/
+'           ^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/
       <SuppressMessage("ReSharper", "all")>
-'      ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 CodeAnalysis/SuppressMessageAttribute#`.ctor`().
+'      ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 System/Diagnostics/CodeAnalysis/SuppressMessageAttribute#`.ctor`().
       Public Class Expressions
-'                  ^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#
+'                  ^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#
 '                              documentation ```vb\nClass Expressions\n```
 
           Private Sub AssignmentToPrefixUnaryExpressions()
-'                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#AssignmentToPrefixUnaryExpressions().
+'                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#AssignmentToPrefixUnaryExpressions().
 '                                                        documentation ```vb\nPrivate Sub Expressions.AssignmentToPrefixUnaryExpressions()\n```
               Dim A = 42
 '                 ^ definition local 0
@@ -41,7 +41,7 @@
           End Sub
 
           Private Sub AssignmentToPrefixBinaryExpressions()
-'                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#AssignmentToPrefixBinaryExpressions().
+'                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#AssignmentToPrefixBinaryExpressions().
 '                                                         documentation ```vb\nPrivate Sub Expressions.AssignmentToPrefixBinaryExpressions()\n```
               Dim A = 42
 '                 ^ definition local 3
@@ -97,7 +97,7 @@
           End Sub
 
           Private Sub AssignmentToBinaryEqualityExpression()
-'                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#AssignmentToBinaryEqualityExpression().
+'                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#AssignmentToBinaryEqualityExpression().
 '                                                          documentation ```vb\nPrivate Sub Expressions.AssignmentToBinaryEqualityExpression()\n```
               Dim A = True
 '                 ^ definition local 4
@@ -138,7 +138,7 @@
           End Sub
 
           Private Sub AssignmentToBinaryExpression()
-'                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#AssignmentToBinaryExpression().
+'                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#AssignmentToBinaryExpression().
 '                                                  documentation ```vb\nPrivate Sub Expressions.AssignmentToBinaryExpression()\n```
               Dim A = 42
 '                 ^ definition local 8
@@ -173,41 +173,41 @@
           End Sub
 
           Structure Struct
-'                   ^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#Struct#
+'                   ^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#Struct#
 '                          documentation ```vb\nStructure Struct\n```
               Public [Property] As Integer
-'                    ^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#Struct#Property.
+'                    ^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#Struct#Property.
 '                               documentation ```vb\nPublic Struct.Property As Integer\n```
           End Structure
 
           Structure IndexedClass
-'                   ^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#IndexedClass#
+'                   ^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#IndexedClass#
 '                                documentation ```vb\nStructure IndexedClass\n```
               Public [Property] As Integer
-'                    ^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#IndexedClass#Property.
+'                    ^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#IndexedClass#Property.
 '                               documentation ```vb\nPublic IndexedClass.Property As Integer\n```
 
               Default Public Property Item(ByVal index As Integer) As Integer
-'                                     ^^^^ definition scip-dotnet nuget . . VBMain/Expressions#IndexedClass#Item.
+'                                     ^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#IndexedClass#Item.
 '                                          documentation ```vb\nPublic Default Property IndexedClass.Item(index As Integer) As Integer\n```
-'                                                ^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#IndexedClass#Item.(index)
+'                                                ^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#IndexedClass#Item.(index)
 '                                                      documentation ```vb\nindex As Integer\n```
                   Get
                       Return [Property]
-'                            ^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#IndexedClass#Property.
+'                            ^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#IndexedClass#Property.
                   End Get
                   Set(ByVal value As Integer)
-'                           ^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#IndexedClass#set_Item().(value)
+'                           ^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#IndexedClass#set_Item().(value)
 '                                 documentation ```vb\nvalue As Integer\n```
                       [Property] = value
-'                     ^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#IndexedClass#Property.
-'                                  ^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#IndexedClass#set_Item().(value)
+'                     ^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#IndexedClass#Property.
+'                                  ^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#IndexedClass#set_Item().(value)
                   End Set
               End Property
           End Structure
 
           Private Sub AssignmentToLeftValueTypes()
-'                     ^^^^^^^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#AssignmentToLeftValueTypes().
+'                     ^^^^^^^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#AssignmentToLeftValueTypes().
 '                                                documentation ```vb\nPrivate Sub Expressions.AssignmentToLeftValueTypes()\n```
               Dim E As (A As Integer, B As Integer) = (1, 2)
 '                 ^ definition local 9
@@ -218,17 +218,17 @@
               Dim C = New Struct With {
 '                 ^ definition local 11
 '                   documentation ```vb\nC As Structure Struct\n```
-'                         ^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Struct#
+'                         ^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Struct#
                   .[Property] = 42
-'                  ^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Struct#Property.
+'                  ^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Struct#Property.
               }
               C.[Property] = 1
 '             ^ reference local 11
-'               ^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Struct#Property.
+'               ^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Struct#Property.
               Dim D = New IndexedClass()
 '                 ^ definition local 12
 '                   documentation ```vb\nD As Structure IndexedClass\n```
-'                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#IndexedClass#
+'                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#IndexedClass#
               D(E.B) = 1
 '             ^ reference local 12
 '               ^ reference local 9
@@ -236,9 +236,9 @@
               Dim X = New IndexedClass With {
 '                 ^ definition local 15
 '                   documentation ```vb\nX As Structure IndexedClass\n```
-'                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#IndexedClass#
+'                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#IndexedClass#
                   .[Property] = 1
-'                  ^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#IndexedClass#Property.
+'                  ^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#IndexedClass#Property.
               }
               E.A = 1
 '             ^ reference local 9
@@ -246,7 +246,7 @@
           End Sub
 
           Private Sub TernaryExpression()
-'                     ^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#TernaryExpression().
+'                     ^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#TernaryExpression().
 '                                       documentation ```vb\nPrivate Sub Expressions.TernaryExpression()\n```
               Dim X = True
 '                 ^ definition local 17
@@ -265,71 +265,71 @@
           End Sub
 
           Class Cast
-'               ^^^^ definition scip-dotnet nuget . . VBMain/Expressions#Cast#
+'               ^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#
 '                    documentation ```vb\nClass Cast\n```
               Public Nested As Cast
-'                    ^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#Cast#Nested.
+'                    ^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#Nested.
 '                           documentation ```vb\nPublic Cast.Nested As Cast\n```
-'                              ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#
+'                              ^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#
               Public Nested2 As Cast2
-'                    ^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#Cast#Nested2.
+'                    ^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#Nested2.
 '                            documentation ```vb\nPublic Cast.Nested2 As Cast2\n```
-'                               ^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#Cast2#
+'                               ^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#Cast2#
 
               Public Function Plus(ByVal other As Cast) As Cast
-'                             ^^^^ definition scip-dotnet nuget . . VBMain/Expressions#Cast#Plus().
+'                             ^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#Plus().
 '                                  documentation ```vb\nPublic Function Cast.Plus(other As Cast) As Cast\n```
-'                                        ^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#Cast#Plus().(other)
+'                                        ^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#Plus().(other)
 '                                              documentation ```vb\nother As Cast\n```
-'                                                 ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#
-'                                                          ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#
+'                                                 ^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#
+'                                                          ^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#
                   Nested = other
-'                 ^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#Nested.
-'                          ^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#Plus().(other)
+'                 ^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#Nested.
+'                          ^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#Plus().(other)
                   Return Me
               End Function
 
               Public Class Cast2
-'                          ^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#Cast#Cast2#
+'                          ^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#Cast2#
 '                                documentation ```vb\nClass Cast2\n```
               End Class
           End Class
 
           Private Function CastExpressions() As Integer
-'                          ^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#CastExpressions().
+'                          ^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#CastExpressions().
 '                                          documentation ```vb\nPrivate Function Expressions.CastExpressions() As Integer\n```
               Dim A As Object = New Cast()
 '                 ^ definition local 21
 '                   documentation ```vb\nA As Object\n```
-'                                   ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#
+'                                   ^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#
               Dim B As Object = New Cast()
 '                 ^ definition local 22
 '                   documentation ```vb\nB As Object\n```
-'                                   ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#
+'                                   ^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#
               Dim C As Cast = (CType(A, Cast)).Plus(CType(B, Cast))
 '                 ^ definition local 23
 '                   documentation ```vb\nC As Class Cast\n```
-'                      ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#
+'                      ^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#
 '                                    ^ reference local 21
-'                                       ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#
-'                                              ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#Plus().
+'                                       ^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#
+'                                              ^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#Plus().
 '                                                         ^ reference local 22
-'                                                            ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#
+'                                                            ^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#
               Dim D As Cast = CType(New Object() {A, B}(0), Cast)
 '                 ^ definition local 24
 '                   documentation ```vb\nD As Class Cast\n```
-'                      ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#
+'                      ^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#
 '                                                 ^ reference local 21
 '                                                    ^ reference local 22
-'                                                           ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#
+'                                                           ^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#
               Dim E = CType((C.Nested.Nested2), Cast.Cast2)
 '                 ^ definition local 25
 '                   documentation ```vb\nE As Class Cast2\n```
 '                            ^ reference local 23
-'                              ^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#Nested.
-'                                     ^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#Nested2.
-'                                               ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#
-'                                                    ^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#Cast2#
+'                              ^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#Nested.
+'                                     ^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#Nested2.
+'                                               ^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#
+'                                                    ^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Cast#Cast2#
               Dim F = CType((1), Int32)
 '                 ^ definition local 26
 '                   documentation ```vb\nF As Integer\n```
@@ -349,7 +349,7 @@
           End Function
 
           Private Function AnonymousObject() As Object
-'                          ^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#AnonymousObject().
+'                          ^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#AnonymousObject().
 '                                          documentation ```vb\nPrivate Function Expressions.AnonymousObject() As Object\n```
               Dim X = New With {Key .Helper = ""}
 '                 ^ definition local 29
@@ -366,123 +366,123 @@
           End Function
 
           Class ObjectCreationClass
-'               ^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#
+'               ^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#
 '                                   documentation ```vb\nClass ObjectCreationClass\n```
               Public Field As D
-'                    ^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#Field.
+'                    ^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#Field.
 '                          documentation ```vb\nPublic ObjectCreationClass.Field As D\n```
-'                             ^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#D#
+'                             ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#D#
 
               Public Sub New(ByVal field As D)
-'                        ^^^ definition scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#`.ctor`().
+'                        ^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#`.ctor`().
 '                            documentation ```vb\nPublic Sub ObjectCreationClass.New(field As D)\n```
-'                                  ^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#`.ctor`().(field)
+'                                  ^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#`.ctor`().(field)
 '                                        documentation ```vb\nfield As D\n```
-'                                           ^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#D#
+'                                           ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#D#
                   Me.Field = field
-'                    ^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#Field.
-'                            ^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#`.ctor`().(field)
+'                    ^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#Field.
+'                            ^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#`.ctor`().(field)
               End Sub
 
               Public Class D
-'                          ^ definition scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#D#
+'                          ^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#D#
 '                            documentation ```vb\nClass D\n```
                   Public Sub New(ByVal a As Integer, ByVal b As String)
-'                            ^^^ definition scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#D#`.ctor`().
+'                            ^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#D#`.ctor`().
 '                                documentation ```vb\nPublic Sub D.New(a As Integer, b As String)\n```
-'                                      ^ definition scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#D#`.ctor`().(a)
+'                                      ^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#D#`.ctor`().(a)
 '                                        documentation ```vb\na As Integer\n```
-'                                                          ^ definition scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#D#`.ctor`().(b)
+'                                                          ^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#D#`.ctor`().(b)
 '                                                            documentation ```vb\nb As String\n```
                   End Sub
               End Class
           End Class
 
           Private Sub ObjectCreation()
-'                     ^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#ObjectCreation().
+'                     ^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreation().
 '                                    documentation ```vb\nPrivate Sub Expressions.ObjectCreation()\n```
               Dim A = New ObjectCreationClass.D(1, "hi")
 '                 ^ definition local 35
 '                   documentation ```vb\nA As Class D\n```
-'                         ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#
-'                                             ^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#D#
+'                         ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#
+'                                             ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#D#
               Dim B = New ObjectCreationClass(A) With {
 '                 ^ definition local 36
 '                   documentation ```vb\nB As Class ObjectCreationClass\n```
-'                         ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#
+'                         ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#
 '                                             ^ reference local 35
                   .Field = A
-'                  ^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#Field.
+'                  ^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#Field.
 '                          ^ reference local 35
               }
               B = New ObjectCreationClass(A)
 '             ^ reference local 36
-'                     ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#
+'                     ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#ObjectCreationClass#
 '                                         ^ reference local 35
           End Sub
 
           Class NamedParametersClass
-'               ^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#
+'               ^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#
 '                                    documentation ```vb\nClass NamedParametersClass\n```
               Public A As Integer
-'                    ^ definition scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#A.
+'                    ^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#A.
 '                      documentation ```vb\nPublic NamedParametersClass.A As Integer\n```
               Public B As String
-'                    ^ definition scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#B.
+'                    ^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#B.
 '                      documentation ```vb\nPublic NamedParametersClass.B As String\n```
 
               Public Sub New(ByVal a As Integer, ByVal b As String)
-'                        ^^^ definition scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#`.ctor`().
+'                        ^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#`.ctor`().
 '                            documentation ```vb\nPublic Sub NamedParametersClass.New(a As Integer, b As String)\n```
-'                                  ^ definition scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#`.ctor`().(a)
+'                                  ^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#`.ctor`().(a)
 '                                    documentation ```vb\na As Integer\n```
-'                                                      ^ definition scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#`.ctor`().(b)
+'                                                      ^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#`.ctor`().(b)
 '                                                        documentation ```vb\nb As String\n```
                   Me.A = a
-'                    ^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#A.
-'                        ^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#`.ctor`().(a)
+'                    ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#A.
+'                        ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#`.ctor`().(a)
                   Me.B = b
-'                    ^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#B.
-'                        ^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#`.ctor`().(b)
+'                    ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#B.
+'                        ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#`.ctor`().(b)
               End Sub
 
               Public Sub Update(ByVal a As Integer, ByVal b As String)
-'                        ^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#Update().
+'                        ^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#Update().
 '                               documentation ```vb\nPublic Sub NamedParametersClass.Update(a As Integer, b As String)\n```
-'                                     ^ definition scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#Update().(a)
+'                                     ^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#Update().(a)
 '                                       documentation ```vb\na As Integer\n```
-'                                                         ^ definition scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#Update().(b)
+'                                                         ^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#Update().(b)
 '                                                           documentation ```vb\nb As String\n```
                   Me.A = a
-'                    ^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#A.
-'                        ^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#Update().(a)
+'                    ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#A.
+'                        ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#Update().(a)
                   Me.B = b
-'                    ^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#B.
-'                        ^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#Update().(b)
+'                    ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#B.
+'                        ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#Update().(b)
               End Sub
           End Class
 
           Private Function NamedParameters() As NamedParametersClass
-'                          ^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#NamedParameters().
+'                          ^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParameters().
 '                                          documentation ```vb\nPrivate Function Expressions.NamedParameters() As NamedParametersClass\n```
-'                                               ^^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#
+'                                               ^^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#
               Dim A = New NamedParametersClass(b:="hi", a:=1)
 '                 ^ definition local 37
 '                   documentation ```vb\nA As Class NamedParametersClass\n```
-'                         ^^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#
-'                                              ^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#`.ctor`().(b)
-'                                                       ^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#`.ctor`().(a)
+'                         ^^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#
+'                                              ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#`.ctor`().(b)
+'                                                       ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#`.ctor`().(a)
               A.Update(b:="foo", a:=42)
 '             ^ reference local 37
-'               ^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#Update().
-'                      ^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#Update().(b)
-'                                ^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#Update().(a)
+'               ^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#Update().
+'                      ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#Update().(b)
+'                                ^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#NamedParametersClass#Update().(a)
               Return A
 '                    ^ reference local 37
           End Function
 
           Private Function AnonymousFunction() As Func(Of Integer, Integer)
-'                          ^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#AnonymousFunction().
+'                          ^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#AnonymousFunction().
 '                                            documentation ```vb\nPrivate Function Expressions.AnonymousFunction() As Func(Of Integer, Integer)\n```
               Dim d = Function(ByVal __ As Integer, ByVal ___ As Integer) 42
 '                 ^ definition local 38
@@ -502,20 +502,20 @@
           End Function
 
           Class Lambda
-'               ^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#Lambda#
+'               ^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#Lambda#
 '                      documentation ```vb\nClass Lambda\n```
               Public Function func(ByVal x As Lambda) As String
-'                             ^^^^ definition scip-dotnet nuget . . VBMain/Expressions#Lambda#func().
+'                             ^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#Lambda#func().
 '                                  documentation ```vb\nPublic Function Lambda.func(x As Lambda) As String\n```
-'                                        ^ definition scip-dotnet nuget . . VBMain/Expressions#Lambda#func().(x)
+'                                        ^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#Lambda#func().(x)
 '                                          documentation ```vb\nx As Lambda\n```
-'                                             ^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Lambda#
+'                                             ^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Lambda#
                   Return ""
               End Function
           End Class
 
           Private Sub LambdaExpressions()
-'                     ^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#LambdaExpressions().
+'                     ^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#LambdaExpressions().
 '                                       documentation ```vb\nPrivate Sub Expressions.LambdaExpressions()\n```
               Dim a = Function(ByVal x As String) x & 1
 '                 ^ definition local 46
@@ -528,22 +528,22 @@
 '                   documentation ```vb\nb As AnonymousType Function <generated method>(aa As Lambda, bb As Lambda) As String\n```
 '                                    ^^ definition local 51
 '                                       documentation ```vb\naa As Lambda\n```
-'                                          ^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Lambda#
+'                                          ^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Lambda#
 '                                                        ^^ definition local 52
 '                                                           documentation ```vb\nbb As Lambda\n```
-'                                                              ^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Lambda#
+'                                                              ^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Lambda#
 '                                                                      ^^ reference local 51
-'                                                                         ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Lambda#func().
+'                                                                         ^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Lambda#func().
 '                                                                              ^^ reference local 52
               Dim c = Function(aaa As Lambda, __ As Lambda)
 '                 ^ definition local 53
 '                   documentation ```vb\nc As AnonymousType Function <generated method>(aaa As Lambda, __ As Lambda) As String\n```
 '                              ^^^ definition local 55
 '                                  documentation ```vb\naaa As Lambda\n```
-'                                     ^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Lambda#
+'                                     ^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Lambda#
 '                                             ^^ definition local 56
 '                                                documentation ```vb\n__ As Lambda\n```
-'                                                   ^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Lambda#
+'                                                   ^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Expressions#Lambda#
                           If True Then
                               Return "hi"
                           End If
@@ -551,7 +551,7 @@
           End Sub
 
           Private Sub TupleExpression()
-'                     ^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#TupleExpression().
+'                     ^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#TupleExpression().
 '                                     documentation ```vb\nPrivate Sub Expressions.TupleExpression()\n```
               Dim A = (1, 2, "")
 '                 ^ definition local 57
@@ -559,7 +559,7 @@
           End Sub
 
           Private Sub ArrayCreation()
-'                     ^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#ArrayCreation().
+'                     ^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#ArrayCreation().
 '                                   documentation ```vb\nPrivate Sub Expressions.ArrayCreation()\n```
               Dim a = {
 '                 ^ definition local 58
@@ -604,7 +604,7 @@
           End Sub
 
           Private Sub [TypeOf]()
-'                     ^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#TypeOf().
+'                     ^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#TypeOf().
 '                              documentation ```vb\nPrivate Sub Expressions.TypeOf()\n```
               Dim a = GetType(Integer)
 '                 ^ definition local 67
@@ -612,7 +612,7 @@
               Dim b = GetType(List(Of String).Enumerator)
 '                 ^ definition local 68
 '                   documentation ```vb\nb As Class Type\n```
-'                                             ^^^^^^^^^^ reference scip-dotnet nuget System.Collections 8.0.0.0 Generic/List#Enumerator#
+'                                             ^^^^^^^^^^ reference scip-dotnet nuget System.Collections 8.0.0.0 System/Collections/Generic/List#Enumerator#
               Dim c = GetType(Dictionary(Of,))
 '                 ^ definition local 69
 '                   documentation ```vb\nc As Class Type\n```
@@ -622,7 +622,7 @@
           End Sub
 
           Private Sub SelectCase()
-'                     ^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#SelectCase().
+'                     ^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#SelectCase().
 '                                documentation ```vb\nPrivate Sub Expressions.SelectCase()\n```
               Dim Some = 42
 '                 ^^^^ definition local 71
@@ -631,21 +631,21 @@
 '                         ^^^^ reference local 71
                   Case 1
                       Debug.WriteLine("One")
-'                     ^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 Diagnostics/Debug#
-'                           ^^^^^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 Diagnostics/Debug#WriteLine(+2).
+'                     ^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 System/Diagnostics/Debug#
+'                           ^^^^^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 System/Diagnostics/Debug#WriteLine(+2).
                   Case 2
                       Debug.WriteLine("One")
-'                     ^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 Diagnostics/Debug#
-'                           ^^^^^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 Diagnostics/Debug#WriteLine(+2).
+'                     ^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 System/Diagnostics/Debug#
+'                           ^^^^^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 System/Diagnostics/Debug#WriteLine(+2).
                   Case Else
                       Debug.WriteLine("More")
-'                     ^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 Diagnostics/Debug#
-'                           ^^^^^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 Diagnostics/Debug#WriteLine(+2).
+'                     ^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 System/Diagnostics/Debug#
+'                           ^^^^^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 System/Diagnostics/Debug#WriteLine(+2).
               End Select
           End Sub
 
           Private Sub Dictionary()
-'                     ^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Expressions#Dictionary().
+'                     ^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Expressions#Dictionary().
 '                                documentation ```vb\nPrivate Sub Expressions.Dictionary()\n```
               Dim A = New Dictionary(Of String, Integer) From {{1, "Test1"}, {2, "Test1"}}
 '                 ^ definition local 72

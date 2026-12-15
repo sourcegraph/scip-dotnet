@@ -1,13 +1,13 @@
   using System.Diagnostics.CodeAnalysis;
 //      ^^^^^^ reference scip-dotnet nuget . . System/
-//             ^^^^^^^^^^^ reference scip-dotnet nuget . . Diagnostics/
-//                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . CodeAnalysis/
+//             ^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/
+//                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/CodeAnalysis/
 
   namespace Main;
 //          ^^^^ reference scip-dotnet nuget . . Main/
 
   [SuppressMessage("ReSharper", "all")]
-// ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 10.0.0.0 CodeAnalysis/SuppressMessageAttribute#`.ctor`().
+// ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 10.0.0.0 System/Diagnostics/CodeAnalysis/SuppressMessageAttribute#`.ctor`().
   public class Expressions
 //             ^^^^^^^^^^^ definition scip-dotnet nuget . . Main/Expressions#
 //                         documentation ```cs\nclass Expressions\n```
@@ -707,7 +707,7 @@
           var b = typeof(List<string>.Enumerator);
 //            ^ definition local 68
 //              documentation ```cs\nType? b\n```
-//                                    ^^^^^^^^^^ reference scip-dotnet nuget System.Collections 10.0.0.0 Generic/List#Enumerator#
+//                                    ^^^^^^^^^^ reference scip-dotnet nuget System.Collections 10.0.0.0 System/Collections/Generic/List#Enumerator#
           var c = typeof(Dictionary<,>);
 //            ^ definition local 69
 //              documentation ```cs\nType? c\n```

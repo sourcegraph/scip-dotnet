@@ -99,8 +99,11 @@ public class ScipDocumentIndexer
             return CreateLocalScipSymbol(sym);
         }
 
+        // POC patch for sourcegraph/scip-dotnet#85: chain nested namespaces so A.B.C becomes A/B/C/, not C/
         var owner = sym.Kind == SymbolKind.Namespace
-            ? CreateScipPackageSymbol(sym)
+            ? (sym.ContainingNamespace is { IsGlobalNamespace: false } parentNamespace
+                ? CreateScipSymbol(parentNamespace)
+                : CreateScipPackageSymbol(sym))
             : CreateScipSymbol(sym.ContainingSymbol);
 
         if (owner.IsLocal())

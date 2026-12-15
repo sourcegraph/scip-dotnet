@@ -1,13 +1,13 @@
   using System.Diagnostics.CodeAnalysis;
 //      ^^^^^^ reference scip-dotnet nuget . . System/
-//             ^^^^^^^^^^^ reference scip-dotnet nuget . . Diagnostics/
-//                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . CodeAnalysis/
+//             ^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/
+//                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/CodeAnalysis/
 
   namespace Main;
 //          ^^^^ reference scip-dotnet nuget . . Main/
 
   [SuppressMessage("ReSharper", "all")]
-// ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 CodeAnalysis/SuppressMessageAttribute#`.ctor`().
+// ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/Diagnostics/CodeAnalysis/SuppressMessageAttribute#`.ctor`().
   public class Statements
 //             ^^^^^^^^^^ definition scip-dotnet nuget . . Main/Statements#
 //                        documentation ```cs\nclass Statements\n```
@@ -19,8 +19,8 @@
           try
           {
               File.ReadLines("asd");
-//            ^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/File#
-//                 ^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/File#ReadLines().
+//            ^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/File#
+//                 ^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/File#ReadLines().
           }
           catch (Exception err)
 //               ^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/Exception#
@@ -83,14 +83,14 @@
 //            ^^^^^^ definition local 6
 //                   documentation ```cs\nIEnumerable<(int F1, int F2)>? result\n```
 //                     ^^^^ reference local 5
-//                          ^^^^^^ reference scip-dotnet nuget System.Linq 9.0.0.0 Linq/Enumerable#Select(+1).
+//                          ^^^^^^ reference scip-dotnet nuget System.Linq 9.0.0.0 System/Linq/Enumerable#Select(+1).
 //                                 ^ definition local 8
 //                                   documentation ```cs\nInferred c\n```
 //                                       ^ reference local 8
 //                                         ^^ reference scip-dotnet nuget . . Main/Statements#Inferred#F1.
 //                                             ^ reference local 8
 //                                               ^^ reference scip-dotnet nuget . . Main/Statements#Inferred#F2.
-//                                                    ^^^^^ reference scip-dotnet nuget System.Linq 9.0.0.0 Linq/Enumerable#Where().
+//                                                    ^^^^^ reference scip-dotnet nuget System.Linq 9.0.0.0 System/Linq/Enumerable#Where().
 //                                                          ^ definition local 10
 //                                                            documentation ```cs\n(int F1, int F2) t\n```
 //                                                               ^ reference local 10
@@ -162,21 +162,21 @@
 //                       documentation ```cs\nprivate long Statements.MultipleUsing()\n```
       {
           using (Stream a = File.OpenRead("a"), b = File.OpenRead("a"))
-//               ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/Stream#
+//               ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/Stream#
 //                      ^ definition local 17
 //                        documentation ```cs\nStream a\n```
-//                          ^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/File#
-//                               ^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/File#OpenRead().
+//                          ^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/File#
+//                               ^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/File#OpenRead().
 //                                              ^ definition local 18
 //                                                documentation ```cs\nStream b\n```
-//                                                  ^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/File#
-//                                                       ^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/File#OpenRead().
+//                                                  ^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/File#
+//                                                       ^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/File#OpenRead().
           {
               return a.Length + b.Length;
 //                   ^ reference local 17
-//                     ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/Stream#Length.
+//                     ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/Stream#Length.
 //                              ^ reference local 18
-//                                ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/Stream#Length.
+//                                ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/Stream#Length.
           }
       }
 

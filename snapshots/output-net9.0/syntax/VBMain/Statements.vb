@@ -1,25 +1,25 @@
   Imports System.Diagnostics.CodeAnalysis
 '         ^^^^^^ reference scip-dotnet nuget . . System/
-'                ^^^^^^^^^^^ reference scip-dotnet nuget . . Diagnostics/
-'                            ^^^^^^^^^^^^ reference scip-dotnet nuget . . CodeAnalysis/
+'                ^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/
+'                            ^^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/CodeAnalysis/
   Imports System.IO
 '         ^^^^^^ reference scip-dotnet nuget . . System/
-'                ^^ reference scip-dotnet nuget . . IO/
+'                ^^ reference scip-dotnet nuget . . System/IO/
 
   Namespace VBMain
-'           ^^^^^^ reference scip-dotnet nuget . . VBMain/
+'           ^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/
       <SuppressMessage("ReSharper", "all")>
-'      ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 CodeAnalysis/SuppressMessageAttribute#`.ctor`().
+'      ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/Diagnostics/CodeAnalysis/SuppressMessageAttribute#`.ctor`().
       Public Class Statements
-'                  ^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Statements#
+'                  ^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#
 '                             documentation ```vb\nClass Statements\n```
           Private Sub [Try]()
-'                     ^^^^^ definition scip-dotnet nuget . . VBMain/Statements#Try().
+'                     ^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#Try().
 '                           documentation ```vb\nPrivate Sub Statements.Try()\n```
               Try
                   File.ReadLines("asd")
-'                 ^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/File#
-'                      ^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/File#ReadLines().
+'                 ^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/File#
+'                      ^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/File#ReadLines().
               Catch err As Exception
 '                   ^^^ definition local 0
 '                       documentation ```vb\nerr As Class Exception\n```
@@ -33,17 +33,17 @@
           End Sub
 
           Private Sub TryWithoutExceptionVariable(fileName As String)
-'                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Statements#TryWithoutExceptionVariable().
+'                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#TryWithoutExceptionVariable().
 '                                                 documentation ```vb\nPrivate Sub Statements.TryWithoutExceptionVariable(fileName As String)\n```
-'                                                 ^^^^^^^^ definition scip-dotnet nuget . . VBMain/Statements#TryWithoutExceptionVariable().(fileName)
+'                                                 ^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#TryWithoutExceptionVariable().(fileName)
 '                                                          documentation ```vb\nfileName As String\n```
               Try
                   File.ReadLines(fileName)
-'                 ^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/File#
-'                      ^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/File#ReadLines().
-'                                ^^^^^^^^ reference scip-dotnet nuget . . VBMain/Statements#TryWithoutExceptionVariable().(fileName)
+'                 ^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/File#
+'                      ^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/File#ReadLines().
+'                                ^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Statements#TryWithoutExceptionVariable().(fileName)
               Catch When fileName.Length = 0
-'                        ^^^^^^^^ reference scip-dotnet nuget . . VBMain/Statements#TryWithoutExceptionVariable().(fileName)
+'                        ^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Statements#TryWithoutExceptionVariable().(fileName)
 '                                 ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/String#Length.
                   Console.WriteLine("empty file name")
 '                 ^^^^^^^ reference scip-dotnet nuget System.Console 9.0.0.0 System/Console#
@@ -56,7 +56,7 @@
           End Sub
 
           Private Function [Default]() As (A As String, B As Boolean)
-'                          ^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Statements#Default().
+'                          ^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#Default().
 '                                    documentation ```vb\nPrivate Function Statements.Default() As (A As String, B As Boolean)\n```
               Dim C As (A As String, B As Boolean) = ("42", 42)
 '                 ^ definition local 1
@@ -66,37 +66,37 @@
           End Function
 
           Public Class Inferred
-'                      ^^^^^^^^ definition scip-dotnet nuget . . VBMain/Statements#Inferred#
+'                      ^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#Inferred#
 '                               documentation ```vb\nClass Inferred\n```
               Property F1 As Int32
-'                      ^^ definition scip-dotnet nuget . . VBMain/Statements#Inferred#F1.
+'                      ^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#Inferred#F1.
 '                         documentation ```vb\nPublic Property Inferred.F1 As Integer\n```
 '                            ^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/Int32#
               Property F2 As Int32
-'                      ^^ definition scip-dotnet nuget . . VBMain/Statements#Inferred#F2.
+'                      ^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#Inferred#F2.
 '                         documentation ```vb\nPublic Property Inferred.F2 As Integer\n```
 '                            ^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/Int32#
           End Class
 
           Private Sub InferredTuples()
-'                     ^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Statements#InferredTuples().
+'                     ^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#InferredTuples().
 '                                    documentation ```vb\nPrivate Sub Statements.InferredTuples()\n```
               Dim List = New List(Of Inferred)()
 '                 ^^^^ definition local 2
 '                      documentation ```vb\nList As Class List(Of Inferred)\n```
-'                                    ^^^^^^^^ reference scip-dotnet nuget . . VBMain/Statements#Inferred#
+'                                    ^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Statements#Inferred#
               Dim Result = List.Select(Function(c) (c.F1, c.F2)).Where(Function(t) t.F2 = 1)
 '                 ^^^^^^ definition local 3
 '                        documentation ```vb\nResult As Interface IEnumerable(Of (F1 As Integer, F2 As Integer))\n```
 '                          ^^^^ reference local 2
-'                               ^^^^^^ reference scip-dotnet nuget System.Linq 9.0.0.0 Linq/Enumerable#Select(+1).
+'                               ^^^^^^ reference scip-dotnet nuget System.Linq 9.0.0.0 System/Linq/Enumerable#Select(+1).
 '                                               ^ definition local 5
 '                                                 documentation ```vb\nc As Inferred\n```
 '                                                   ^ reference local 5
-'                                                     ^^ reference scip-dotnet nuget . . VBMain/Statements#Inferred#F1.
+'                                                     ^^ reference scip-dotnet nuget . . VBMain/VBMain/Statements#Inferred#F1.
 '                                                         ^ reference local 5
-'                                                           ^^ reference scip-dotnet nuget . . VBMain/Statements#Inferred#F2.
-'                                                                ^^^^^ reference scip-dotnet nuget System.Linq 9.0.0.0 Linq/Enumerable#Where().
+'                                                           ^^ reference scip-dotnet nuget . . VBMain/VBMain/Statements#Inferred#F2.
+'                                                                ^^^^^ reference scip-dotnet nuget System.Linq 9.0.0.0 System/Linq/Enumerable#Where().
 '                                                                               ^ definition local 7
 '                                                                                 documentation ```vb\nt As (F1 As Integer, F2 As Integer)\n```
 '                                                                                  ^ reference local 7
@@ -104,7 +104,7 @@
           End Sub
 
           Private Function MultipleInitializers() As Integer
-'                          ^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Statements#MultipleInitializers().
+'                          ^^^^^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#MultipleInitializers().
 '                                               documentation ```vb\nPrivate Function Statements.MultipleInitializers() As Integer\n```
               Dim a As Integer = 1, b As Integer = 2
 '                 ^ definition local 10
@@ -117,14 +117,14 @@
           End Function
 
           Class MyDisposable
-'               ^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Statements#MyDisposable#
+'               ^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#MyDisposable#
 '                            documentation ```vb\nClass MyDisposable\n```
 '                            relationship implementation scip-dotnet nuget System.Runtime 9.0.0.0 System/IDisposable#
               Implements IDisposable
 '                        ^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IDisposable#
 
               Private Sub Dispose() Implements IDisposable.Dispose
-'                         ^^^^^^^ definition scip-dotnet nuget . . VBMain/Statements#MyDisposable#Dispose().
+'                         ^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#MyDisposable#Dispose().
 '                                 documentation ```vb\nPrivate Sub MyDisposable.Dispose()\n```
 '                                 relationship implementation reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IDisposable#Dispose().
 '                                              ^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IDisposable#
@@ -135,13 +135,13 @@
           End Class
 
           Private Function [Using]() As MyDisposable
-'                          ^^^^^^^ definition scip-dotnet nuget . . VBMain/Statements#Using().
+'                          ^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#Using().
 '                                  documentation ```vb\nPrivate Function Statements.Using() As MyDisposable\n```
-'                                       ^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Statements#MyDisposable#
+'                                       ^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Statements#MyDisposable#
               Dim b = New MyDisposable()
 '                 ^ definition local 12
 '                   documentation ```vb\nb As Class MyDisposable\n```
-'                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Statements#MyDisposable#
+'                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/Statements#MyDisposable#
 
               Using a = b
 '                   ^ definition local 13
@@ -153,29 +153,29 @@
           End Function
 
           Private Function MultipleUsing() As Long
-'                          ^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Statements#MultipleUsing().
+'                          ^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#MultipleUsing().
 '                                        documentation ```vb\nPrivate Function Statements.MultipleUsing() As Long\n```
               Using a As Stream = File.OpenRead("a"), b As Stream = File.OpenRead("a")
 '                   ^ definition local 14
 '                     documentation ```vb\na As Class Stream\n```
-'                        ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/Stream#
-'                                 ^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/File#
-'                                      ^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/File#OpenRead().
+'                        ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/Stream#
+'                                 ^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/File#
+'                                      ^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/File#OpenRead().
 '                                                     ^ definition local 15
 '                                                       documentation ```vb\nb As Class Stream\n```
-'                                                          ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/Stream#
-'                                                                   ^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/File#
-'                                                                        ^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/File#OpenRead().
+'                                                          ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/Stream#
+'                                                                   ^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/File#
+'                                                                        ^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/File#OpenRead().
                   Return a.Length + b.Length
 '                        ^ reference local 14
-'                          ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/Stream#Length.
+'                          ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/Stream#Length.
 '                                   ^ reference local 15
-'                                     ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 IO/Stream#Length.
+'                                     ^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IO/Stream#Length.
               End Using
           End Function
 
           Private Function Foreach() As Integer
-'                          ^^^^^^^ definition scip-dotnet nuget . . VBMain/Statements#Foreach().
+'                          ^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Statements#Foreach().
 '                                  documentation ```vb\nPrivate Function Statements.Foreach() As Integer\n```
               Dim y = New Integer() {1}
 '                 ^ definition local 16

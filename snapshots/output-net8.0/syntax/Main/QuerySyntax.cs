@@ -1,13 +1,13 @@
   using System.Diagnostics.CodeAnalysis;
 //      ^^^^^^ reference scip-dotnet nuget . . System/
-//             ^^^^^^^^^^^ reference scip-dotnet nuget . . Diagnostics/
-//                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . CodeAnalysis/
+//             ^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/
+//                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/CodeAnalysis/
 
   namespace Main;
 //          ^^^^ reference scip-dotnet nuget . . Main/
 
   [SuppressMessage("ReSharper", "all")]
-// ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 CodeAnalysis/SuppressMessageAttribute#`.ctor`().
+// ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 System/Diagnostics/CodeAnalysis/SuppressMessageAttribute#`.ctor`().
   public class QuerySyntax
 //             ^^^^^^^^^^^ definition scip-dotnet nuget . . Main/QuerySyntax#
 //                         documentation ```cs\nclass QuerySyntax\n```
@@ -225,7 +225,7 @@
 //                                                           documentation ```cs\n? newGroup\n```
               orderby newGroup.Key
 //                    ^^^^^^^^ reference local 31
-//                             ^^^ reference scip-dotnet nuget System.Linq 8.0.0.0 Linq/IGrouping#Key.
+//                             ^^^ reference scip-dotnet nuget System.Linq 8.0.0.0 System/Linq/IGrouping#Key.
               select newGroup;
 //                   ^^^^^^^^ reference local 31
       }

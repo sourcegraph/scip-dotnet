@@ -1,17 +1,17 @@
   Imports System.Diagnostics.CodeAnalysis
 '         ^^^^^^ reference scip-dotnet nuget . . System/
-'                ^^^^^^^^^^^ reference scip-dotnet nuget . . Diagnostics/
-'                            ^^^^^^^^^^^^ reference scip-dotnet nuget . . CodeAnalysis/
+'                ^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/
+'                            ^^^^^^^^^^^^ reference scip-dotnet nuget . . System/Diagnostics/CodeAnalysis/
 
   Namespace VBMain
-'           ^^^^^^ reference scip-dotnet nuget . . VBMain/
+'           ^^^^^^ reference scip-dotnet nuget . . VBMain/VBMain/
       <SuppressMessage("ReSharper", "all")>
-'      ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 10.0.0.0 CodeAnalysis/SuppressMessageAttribute#`.ctor`().
+'      ^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 10.0.0.0 System/Diagnostics/CodeAnalysis/SuppressMessageAttribute#`.ctor`().
       Public Class Literals
-'                  ^^^^^^^^ definition scip-dotnet nuget . . VBMain/Literals#
+'                  ^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Literals#
 '                           documentation ```vb\nClass Literals\n```
           Private Function Interpolation() As String
-'                          ^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Literals#Interpolation().
+'                          ^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/VBMain/Literals#Interpolation().
 '                                        documentation ```vb\nPrivate Function Literals.Interpolation() As String\n```
               Dim a = 1
 '                 ^ definition local 0
