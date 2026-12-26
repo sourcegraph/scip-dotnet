@@ -195,21 +195,27 @@
 //                                          documentation ```cs\npublic static void Methods.InheritedOverloads()\n```
       {
           new InheritedOverloads1().Method();
+//        ^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads1#`.ctor`().
 //            ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads1#
 //                                  ^^^^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads1#Method().
           new InheritedOverloads2().Method();
+//        ^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads2#`.ctor`().
 //            ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads2#
 //                                  ^^^^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads1#Method().
           new InheritedOverloads2().Method(42);
+//        ^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads2#`.ctor`().
 //            ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads2#
 //                                  ^^^^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads2#Method().
           new InheritedOverloads3().Method();
+//        ^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads3#`.ctor`().
 //            ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads3#
 //                                  ^^^^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads1#Method().
           new InheritedOverloads3().Method(42);
+//        ^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads3#`.ctor`().
 //            ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads3#
 //                                  ^^^^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads2#Method().
           new InheritedOverloads3().Method("42");
+//        ^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads3#`.ctor`().
 //            ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads3#
 //                                  ^^^^^^ reference scip-dotnet nuget . . Main/Methods#InheritedOverloads3#Method().
       }

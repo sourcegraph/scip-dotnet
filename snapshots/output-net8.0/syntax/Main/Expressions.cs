@@ -230,6 +230,7 @@
           var c = new Struct { Property = 42 };
 //            ^ definition local 11
 //              documentation ```cs\nStruct c\n```
+//                ^^^ reference scip-dotnet nuget . . Main/Expressions#Struct#`.ctor`().
 //                    ^^^^^^ reference scip-dotnet nuget . . Main/Expressions#Struct#
 //                             ^^^^^^^^ reference scip-dotnet nuget . . Main/Expressions#Struct#Property.
           c.Property = 1;
@@ -238,6 +239,7 @@
           var d = new IndexedClass();
 //            ^ definition local 12
 //              documentation ```cs\nIndexedClass d\n```
+//                ^^^ reference scip-dotnet nuget . . Main/Expressions#IndexedClass#`.ctor`().
 //                    ^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Expressions#IndexedClass#
           d[b] = 1;
 //        ^ reference local 12
@@ -248,6 +250,7 @@
           var x = new IndexedClass
 //            ^ definition local 13
 //              documentation ```cs\nIndexedClass x\n```
+//                ^^^ reference scip-dotnet nuget . . Main/Expressions#IndexedClass#`.ctor`().
 //                    ^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Expressions#IndexedClass#
           {
               Property = 1,
@@ -335,10 +338,12 @@
           object a = new Cast();
 //               ^ definition local 20
 //                 documentation ```cs\nobject a\n```
+//                   ^^^ reference scip-dotnet nuget . . Main/Expressions#Cast#`.ctor`().
 //                       ^^^^ reference scip-dotnet nuget . . Main/Expressions#Cast#
           object b = new Cast();
 //               ^ definition local 21
 //                 documentation ```cs\nobject b\n```
+//                   ^^^ reference scip-dotnet nuget . . Main/Expressions#Cast#`.ctor`().
 //                       ^^^^ reference scip-dotnet nuget . . Main/Expressions#Cast#
           Cast c = ((Cast)a).plus((Cast)b);
 //        ^^^^ reference scip-dotnet nuget . . Main/Expressions#Cast#
@@ -425,6 +430,7 @@
 //        ^^^^^^^^^^ reference scip-dotnet nuget . . Main/Expressions#TargetType#
 //                   ^ definition local 34
 //                     documentation ```cs\nTargetType x\n```
+//                       ^^^ reference scip-dotnet nuget . . Main/Expressions#TargetType#`.ctor`().
           return x;
 //               ^ reference local 34
       }
@@ -484,11 +490,13 @@
           var a = new ObjectCreationClass.D(1, "hi");
 //            ^ definition local 36
 //              documentation ```cs\nD? a\n```
+//                ^^^ reference scip-dotnet nuget . . Main/Expressions#ObjectCreationClass#D#`.ctor`().
 //                    ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Expressions#ObjectCreationClass#
 //                                        ^ reference scip-dotnet nuget . . Main/Expressions#ObjectCreationClass#D#
           var b = new ObjectCreationClass(a)
 //            ^ definition local 37
 //              documentation ```cs\nObjectCreationClass? b\n```
+//                ^^^ reference scip-dotnet nuget . . Main/Expressions#ObjectCreationClass#`.ctor`().
 //                    ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Expressions#ObjectCreationClass#
 //                                        ^ reference local 36
           {
@@ -498,10 +506,12 @@
           };
           b = new ObjectCreationClass(a);
 //        ^ reference local 37
+//            ^^^ reference scip-dotnet nuget . . Main/Expressions#ObjectCreationClass#`.ctor`().
 //                ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Expressions#ObjectCreationClass#
 //                                    ^ reference local 36
           b = new ObjectCreationClass(a) { };
 //        ^ reference local 37
+//            ^^^ reference scip-dotnet nuget . . Main/Expressions#ObjectCreationClass#`.ctor`().
 //                ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Expressions#ObjectCreationClass#
 //                                    ^ reference local 36
       }
@@ -558,6 +568,7 @@
           var a = new NamedParametersClass(b: "hi", a: 1);
 //            ^ definition local 38
 //              documentation ```cs\nNamedParametersClass? a\n```
+//                ^^^ reference scip-dotnet nuget . . Main/Expressions#NamedParametersClass#`.ctor`().
 //                    ^^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Expressions#NamedParametersClass#
 //                                         ^ reference scip-dotnet nuget . . Main/Expressions#NamedParametersClass#`.ctor`().(b)
 //                                                  ^ reference scip-dotnet nuget . . Main/Expressions#NamedParametersClass#`.ctor`().(a)
@@ -775,6 +786,7 @@
 //        ^^^^^^^ reference scip-dotnet nuget . . Main/Expressions#IAnimal#
 //                ^^^ definition local 73
 //                    documentation ```cs\nIAnimal dog\n```
+//                      ^^^ reference scip-dotnet nuget . . Main/Expressions#Dog#`.ctor`().
 //                          ^^^ reference scip-dotnet nuget . . Main/Expressions#Dog#
           var b = dog switch
 //            ^ definition local 74
@@ -794,6 +806,7 @@
 //                     ^ reference local 76
 //                       ^^^^^ reference scip-dotnet nuget . . Main/Expressions#Dog#Sound().
               _ => throw new ArgumentOutOfRangeException()
+//                       ^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 System/ArgumentOutOfRangeException#`.ctor`().
 //                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 System/ArgumentOutOfRangeException#
           };
       }
@@ -805,6 +818,7 @@
           var a = new Dictionary<string, int> { ["a"] = 65 };
 //            ^ definition local 77
 //              documentation ```cs\nDictionary<string, int>? a\n```
+//                ^^^ reference scip-dotnet nuget System.Collections 8.0.0.0 Generic/Dictionary#`.ctor`().
       }
 
       void Is()

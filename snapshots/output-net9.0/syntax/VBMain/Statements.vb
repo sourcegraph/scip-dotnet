@@ -84,6 +84,7 @@
               Dim List = New List(Of Inferred)()
 '                 ^^^^ definition local 2
 '                      documentation ```vb\nList As Class List(Of Inferred)\n```
+'                        ^^^ reference scip-dotnet nuget System.Collections 9.0.0.0 Generic/List#`.ctor`().
 '                                    ^^^^^^^^ reference scip-dotnet nuget . . VBMain/Statements#Inferred#
               Dim Result = List.Select(Function(c) (c.F1, c.F2)).Where(Function(t) t.F2 = 1)
 '                 ^^^^^^ definition local 3
@@ -130,6 +131,7 @@
 '                                              ^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IDisposable#
 '                                                          ^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/IDisposable#Dispose().
                   Throw New NotImplementedException()
+'                       ^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/NotImplementedException#`.ctor`().
 '                           ^^^^^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/NotImplementedException#
               End Sub
           End Class
@@ -141,6 +143,7 @@
               Dim b = New MyDisposable()
 '                 ^ definition local 12
 '                   documentation ```vb\nb As Class MyDisposable\n```
+'                     ^^^ reference scip-dotnet nuget . . VBMain/Statements#MyDisposable#`.ctor`().
 '                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Statements#MyDisposable#
 
               Using a = b

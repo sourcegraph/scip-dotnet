@@ -78,6 +78,7 @@
           var list = new List<Inferred>();
 //            ^^^^ definition local 5
 //                 documentation ```cs\nList<Inferred>? list\n```
+//                   ^^^ reference scip-dotnet nuget System.Collections 9.0.0.0 Generic/List#`.ctor`().
 //                            ^^^^^^^^ reference scip-dotnet nuget . . Main/Statements#Inferred#
           var result = list.Select(c => (c.F1, c.F2)).Where(t => t.F2 == 1);
 //            ^^^^^^ definition local 6
@@ -146,6 +147,7 @@
           var b = new MyDisposable();
 //            ^ definition local 15
 //              documentation ```cs\nMyDisposable? b\n```
+//                ^^^ reference scip-dotnet nuget . . Main/Statements#MyDisposable#`.ctor`().
 //                    ^^^^^^^^^^^^ reference scip-dotnet nuget . . Main/Statements#MyDisposable#
           using (var a = b)
 //                   ^ definition local 16

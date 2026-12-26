@@ -129,6 +129,7 @@
 '                                                           ^^^^^^ reference scip-dotnet nuget . . VBMain/Methods#IHello#
 '                                                                  ^^^^^ reference scip-dotnet nuget . . VBMain/Methods#IHello#Hello().
                   Throw New NotImplementedException()
+'                       ^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 System/NotImplementedException#`.ctor`().
 '                           ^^^^^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 System/NotImplementedException#
               End Function
 
@@ -185,6 +186,7 @@
 '                 ^ definition local 2
 '                   documentation ```vb\na As Class InheritedOverloads1\n```
 '                      ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Methods#InheritedOverloads1#
+'                                            ^^^ reference scip-dotnet nuget . . VBMain/Methods#InheritedOverloads1#`.ctor`().
 '                                                ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Methods#InheritedOverloads1#
               a.Method()
 '             ^ reference local 2
@@ -193,6 +195,7 @@
 '                 ^ definition local 3
 '                   documentation ```vb\nb As Class InheritedOverloads2\n```
 '                      ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Methods#InheritedOverloads2#
+'                                            ^^^ reference scip-dotnet nuget . . VBMain/Methods#InheritedOverloads2#`.ctor`().
 '                                                ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Methods#InheritedOverloads2#
               DirectCast(b, InheritedOverloads1).Method()
 '                        ^ reference local 3
@@ -205,6 +208,7 @@
 '                 ^ definition local 4
 '                   documentation ```vb\nc As Class InheritedOverloads3\n```
 '                      ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Methods#InheritedOverloads3#
+'                                            ^^^ reference scip-dotnet nuget . . VBMain/Methods#InheritedOverloads3#`.ctor`().
 '                                                ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Methods#InheritedOverloads3#
               DirectCast(c, InheritedOverloads1).Method()
 '                        ^ reference local 4

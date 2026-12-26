@@ -218,6 +218,7 @@
               Dim C = New Struct With {
 '                 ^ definition local 11
 '                   documentation ```vb\nC As Structure Struct\n```
+'                     ^^^ reference scip-dotnet nuget . . VBMain/Expressions#Struct#`.ctor`().
 '                         ^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Struct#
                   .[Property] = 42
 '                  ^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Struct#Property.
@@ -228,6 +229,7 @@
               Dim D = New IndexedClass()
 '                 ^ definition local 12
 '                   documentation ```vb\nD As Structure IndexedClass\n```
+'                     ^^^ reference scip-dotnet nuget . . VBMain/Expressions#IndexedClass#`.ctor`().
 '                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#IndexedClass#
               D(E.B) = 1
 '             ^ reference local 12
@@ -236,6 +238,7 @@
               Dim X = New IndexedClass With {
 '                 ^ definition local 15
 '                   documentation ```vb\nX As Structure IndexedClass\n```
+'                     ^^^ reference scip-dotnet nuget . . VBMain/Expressions#IndexedClass#`.ctor`().
 '                         ^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#IndexedClass#
                   .[Property] = 1
 '                  ^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#IndexedClass#Property.
@@ -301,10 +304,12 @@
               Dim A As Object = New Cast()
 '                 ^ definition local 21
 '                   documentation ```vb\nA As Object\n```
+'                               ^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#`.ctor`().
 '                                   ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#
               Dim B As Object = New Cast()
 '                 ^ definition local 22
 '                   documentation ```vb\nB As Object\n```
+'                               ^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#`.ctor`().
 '                                   ^^^^ reference scip-dotnet nuget . . VBMain/Expressions#Cast#
               Dim C As Cast = (CType(A, Cast)).Plus(CType(B, Cast))
 '                 ^ definition local 23
@@ -404,11 +409,13 @@
               Dim A = New ObjectCreationClass.D(1, "hi")
 '                 ^ definition local 35
 '                   documentation ```vb\nA As Class D\n```
+'                     ^^^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#D#`.ctor`().
 '                         ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#
 '                                             ^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#D#
               Dim B = New ObjectCreationClass(A) With {
 '                 ^ definition local 36
 '                   documentation ```vb\nB As Class ObjectCreationClass\n```
+'                     ^^^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#`.ctor`().
 '                         ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#
 '                                             ^ reference local 35
                   .Field = A
@@ -417,6 +424,7 @@
               }
               B = New ObjectCreationClass(A)
 '             ^ reference local 36
+'                 ^^^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#`.ctor`().
 '                     ^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#ObjectCreationClass#
 '                                         ^ reference local 35
           End Sub
@@ -469,6 +477,7 @@
               Dim A = New NamedParametersClass(b:="hi", a:=1)
 '                 ^ definition local 37
 '                   documentation ```vb\nA As Class NamedParametersClass\n```
+'                     ^^^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#`.ctor`().
 '                         ^^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#
 '                                              ^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#`.ctor`().(b)
 '                                                       ^ reference scip-dotnet nuget . . VBMain/Expressions#NamedParametersClass#`.ctor`().(a)
@@ -650,6 +659,7 @@
               Dim A = New Dictionary(Of String, Integer) From {{1, "Test1"}, {2, "Test1"}}
 '                 ^ definition local 72
 '                   documentation ```vb\nA As Class Dictionary(Of String, Integer)\n```
+'                     ^^^ reference scip-dotnet nuget System.Collections 10.0.0.0 Generic/Dictionary#`.ctor`().
           End Sub
 
       End Class

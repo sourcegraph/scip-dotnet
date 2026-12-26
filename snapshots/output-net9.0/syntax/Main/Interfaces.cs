@@ -131,6 +131,7 @@
 //                                                         documentation ```cs\nIGetNext<T> other\n```
           {
               throw new NotImplementedException();
+//                  ^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/NotImplementedException#`.ctor`().
 //                      ^^^^^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 9.0.0.0 System/NotImplementedException#
           }
       }

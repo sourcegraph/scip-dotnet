@@ -16,11 +16,13 @@
 //         ^^^^^^^^ reference scip-dotnet nuget . . Main/QuerySyntax#IGeneric#
 //                   ^^^^^^^ definition scip-dotnet nuget . . Main/QuerySyntax#sourceA.
 //                           documentation ```cs\nprivate List<IGeneric> QuerySyntax.sourceA\n```
+//                             ^^^ reference scip-dotnet nuget System.Collections 8.0.0.0 Generic/List#`.ctor`().
 //                                      ^^^^^^^^ reference scip-dotnet nuget . . Main/QuerySyntax#IGeneric#
       List<IGeneric> sourceB = new List<IGeneric>();
 //         ^^^^^^^^ reference scip-dotnet nuget . . Main/QuerySyntax#IGeneric#
 //                   ^^^^^^^ definition scip-dotnet nuget . . Main/QuerySyntax#sourceB.
 //                           documentation ```cs\nprivate List<IGeneric> QuerySyntax.sourceB\n```
+//                             ^^^ reference scip-dotnet nuget System.Collections 8.0.0.0 Generic/List#`.ctor`().
 //                                      ^^^^^^^^ reference scip-dotnet nuget . . Main/QuerySyntax#IGeneric#
 
       interface IGeneric
