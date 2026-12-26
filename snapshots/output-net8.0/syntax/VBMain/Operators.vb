@@ -102,6 +102,7 @@
 '                                                   documentation ```vb\nPublic Overrides Function TrueFalse.GetHashCode() As Integer\n```
 '                                                   relationship implementation reference scip-dotnet nuget System.Runtime 8.0.0.0 System/Object#GetHashCode().
                   Throw New NotImplementedException()
+'                       ^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 System/NotImplementedException#`.ctor`().
 '                           ^^^^^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 8.0.0.0 System/NotImplementedException#
               End Function
 

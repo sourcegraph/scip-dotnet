@@ -21,6 +21,7 @@
 '                       ^^^^^ definition scip-dotnet nuget . . VBMain/Properties#set_Set().(value)
 '                             documentation ```vb\nvalue As Char\n```
                   Throw New NotImplementedException()
+'                       ^^^ reference scip-dotnet nuget System.Runtime 10.0.0.0 System/NotImplementedException#`.ctor`().
 '                           ^^^^^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 10.0.0.0 System/NotImplementedException#
               End Set
           End Property

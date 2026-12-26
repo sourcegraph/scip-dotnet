@@ -14,11 +14,13 @@
 '                 ^^^^^^^ definition scip-dotnet nuget . . VBMain/QuerySyntax#sourceA.
 '                         documentation ```vb\nPrivate QuerySyntax.sourceA As List(Of IGeneric)\n```
 '                                    ^^^^^^^^ reference scip-dotnet nuget . . VBMain/QuerySyntax#IGeneric#
+'                                                ^^^ reference scip-dotnet nuget System.Collections 9.0.0.0 Generic/List#`.ctor`().
 '                                                            ^^^^^^^^ reference scip-dotnet nuget . . VBMain/QuerySyntax#IGeneric#
           Private sourceB As List(Of IGeneric) = New List(Of IGeneric)()
 '                 ^^^^^^^ definition scip-dotnet nuget . . VBMain/QuerySyntax#sourceB.
 '                         documentation ```vb\nPrivate QuerySyntax.sourceB As List(Of IGeneric)\n```
 '                                    ^^^^^^^^ reference scip-dotnet nuget . . VBMain/QuerySyntax#IGeneric#
+'                                                ^^^ reference scip-dotnet nuget System.Collections 9.0.0.0 Generic/List#`.ctor`().
 '                                                            ^^^^^^^^ reference scip-dotnet nuget . . VBMain/QuerySyntax#IGeneric#
 
           Interface IGeneric

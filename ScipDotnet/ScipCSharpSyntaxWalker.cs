@@ -28,6 +28,24 @@ public class ScipCSharpSyntaxWalker : CSharpSyntaxWalker
         base.VisitIdentifierName(node);
     }
 
+    public override void VisitObjectCreationExpression(ObjectCreationExpressionSyntax node)
+    {
+        VisitConstructorCall(node);
+        base.VisitObjectCreationExpression(node);
+    }
+
+    public override void VisitImplicitObjectCreationExpression(ImplicitObjectCreationExpressionSyntax node)
+    {
+        VisitConstructorCall(node);
+        base.VisitImplicitObjectCreationExpression(node);
+    }
+
+    // The type name already refers to the type, and `new(...)` has no type name, so the constructor goes on `new`.
+    private void VisitConstructorCall(BaseObjectCreationExpressionSyntax node)
+    {
+        _scipDocumentIndexer.VisitOccurrence(_semanticModel.GetSymbolInfo(node).Symbol, node.NewKeyword.GetLocation(), false);
+    }
+
     public override void VisitClassDeclaration(ClassDeclarationSyntax node)
     {
         _scipDocumentIndexer.VisitOccurrence(_semanticModel.GetDeclaredSymbol(node), node.Identifier.GetLocation(), true);

@@ -13,6 +13,7 @@
           Private EventHandlerList As New ArrayList
 '                 ^^^^^^^^^^^^^^^^ definition scip-dotnet nuget . . VBMain/Events#EventHandlerList.
 '                                  documentation ```vb\nPrivate Events.EventHandlerList As ArrayList\n```
+'                                     ^^^ reference scip-dotnet nuget System.Runtime 10.0.0.0 Collections/ArrayList#`.ctor`().
 '                                         ^^^^^^^^^ reference scip-dotnet nuget System.Runtime 10.0.0.0 Collections/ArrayList#
 
           Public Event Event1 As EventHandler(Of Integer)
@@ -72,6 +73,7 @@
 '                                   documentation ```vb\nPrivate Sub Events.Event1Handler()\n```
 '                                                ^^^^^^ reference scip-dotnet nuget . . VBMain/Events#Event1#
               Throw New NotImplementedException()
+'                   ^^^ reference scip-dotnet nuget System.Runtime 10.0.0.0 System/NotImplementedException#`.ctor`().
 '                       ^^^^^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 10.0.0.0 System/NotImplementedException#
           End Sub
       End Class

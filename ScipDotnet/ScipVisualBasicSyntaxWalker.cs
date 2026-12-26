@@ -25,6 +25,12 @@ public class ScipVisualBasicSyntaxWalker : VisualBasicSyntaxWalker
         base.VisitIdentifierName(node);
     }
 
+    public override void VisitObjectCreationExpression(ObjectCreationExpressionSyntax node)
+    {
+        _scipDocumentIndexer.VisitOccurrence(_semanticModel.GetSymbolInfo(node).Symbol, node.NewKeyword.GetLocation(), false);
+        base.VisitObjectCreationExpression(node);
+    }
+
     public override void VisitClassStatement(ClassStatementSyntax node)
     {
         _scipDocumentIndexer.VisitOccurrence(_semanticModel.GetDeclaredSymbol(node), node.Identifier.GetLocation(), true);

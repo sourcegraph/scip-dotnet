@@ -21,6 +21,7 @@
 //             documentation ```cs\nprivate char Properties.Set { set; }\n```
       {
           set { throw new NotImplementedException(); }
+//                    ^^^ reference scip-dotnet nuget System.Runtime 10.0.0.0 System/NotImplementedException#`.ctor`().
 //                        ^^^^^^^^^^^^^^^^^^^^^^^ reference scip-dotnet nuget System.Runtime 10.0.0.0 System/NotImplementedException#
       }
 

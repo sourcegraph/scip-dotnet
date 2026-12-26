@@ -116,10 +116,12 @@
           var person = new Person("a", "b");
 //            ^^^^^^ definition local 1
 //                   documentation ```cs\nPerson? person\n```
+//                     ^^^ reference scip-dotnet nuget . . Main/Records#Person#`.ctor`().
 //                         ^^^^^^ reference scip-dotnet nuget . . Main/Records#Person#
           var teacher = new Teacher("a", "b", "c");
 //            ^^^^^^^ definition local 2
 //                    documentation ```cs\nTeacher? teacher\n```
+//                      ^^^ reference scip-dotnet nuget . . Main/Records#Teacher#`.ctor`().
 //                          ^^^^^^^ reference scip-dotnet nuget . . Main/Records#Teacher#
       }
 

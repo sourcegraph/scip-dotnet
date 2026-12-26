@@ -24,6 +24,7 @@
           var greeter = new Greeter();
 //            ^^^^^^^ definition local 0
 //                    documentation ```cs\nGreeter? greeter\n```
+//                      ^^^ reference scip-dotnet nuget . . SlnxTest/Greeter#`.ctor`().
 //                          ^^^^^^^ reference scip-dotnet nuget . . SlnxTest/Greeter#
           Console.WriteLine(greeter.Greet("World"));
 //        ^^^^^^^ reference scip-dotnet nuget System.Console 10.0.0.0 System/Console#
